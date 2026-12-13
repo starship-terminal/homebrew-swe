@@ -1,6 +1,6 @@
 # homebrew-swe
 
-Homebrew tap for [SWE](https://github.com/c-wenlong/swe): the Mac app
+Homebrew tap for [SWE](https://github.com/starship-terminal/swe): the Mac app
 (cask) and the `swe` CLI (formula). SWE Wraps Everything — it was
 `quiver` before the rename, and this tap was `homebrew-quiver`.
 
@@ -9,13 +9,13 @@ Homebrew tap for [SWE](https://github.com/c-wenlong/swe): the Mac app
 The Mac app (Apple silicon, macOS 26 or later):
 
 ```bash
-brew install --cask c-wenlong/swe/swe
+brew install --cask starship-terminal/swe/swe
 ```
 
 The `swe` CLI on its own:
 
 ```bash
-brew install c-wenlong/swe/swe
+brew install starship-terminal/swe/swe
 ```
 
 The app updates itself through Sparkle, so `brew upgrade` skips it unless you
