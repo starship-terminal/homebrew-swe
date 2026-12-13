@@ -1,6 +1,6 @@
 cask "swe" do
-  version "1.2.2"
-  sha256 "a031f1a05df481229036be1d8d37b7b2357a68294f0d5fad0cbb7f58823cfb2a"
+  version "1.2.4"
+  sha256 "22af2a02c6207fceb7e1f67180c24a6f5d024f79962f6f609c71445818b753b2"
 
   url "https://github.com/c-wenlong/swe/releases/download/v#{version}/SWE-#{version}.dmg"
   name "SWE"

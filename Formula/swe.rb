@@ -3,9 +3,9 @@ class Swe < Formula
 
   desc "Manage AI coding CLIs, their sessions, usage and rate limits"
   homepage "https://github.com/c-wenlong/swe"
-  url "https://github.com/c-wenlong/swe/releases/download/v1.2.2/swe-1.2.2-py3-none-any.whl",
+  url "https://github.com/c-wenlong/swe/releases/download/v1.2.4/swe-1.2.4-py3-none-any.whl",
       using: :nounzip
-  sha256 "36b97aeb986dbf86168481f4b2ab3dc0620f3adcf8b5063973619f2ab19922fa"
+  sha256 "677bd0607bf53cd376794f936fde53d25e586bdd3922372ea45c815826eb14c2"
   license "MIT"
 
   livecheck do
