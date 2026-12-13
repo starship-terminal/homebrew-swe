@@ -2,13 +2,13 @@ cask "swe" do
   version "1.2.4"
   sha256 "22af2a02c6207fceb7e1f67180c24a6f5d024f79962f6f609c71445818b753b2"
 
-  url "https://github.com/c-wenlong/swe/releases/download/v#{version}/SWE-#{version}.dmg"
+  url "https://github.com/starship-terminal/swe/releases/download/v#{version}/SWE-#{version}.dmg"
   name "SWE"
   desc "Manage AI coding CLIs, their sessions, usage and rate limits"
-  homepage "https://github.com/c-wenlong/swe"
+  homepage "https://github.com/starship-terminal/swe"
 
   livecheck do
-    url "https://github.com/c-wenlong/swe/releases/latest/download/appcast.xml"
+    url "https://github.com/starship-terminal/swe/releases/latest/download/appcast.xml"
     strategy :sparkle, &:short_version
   end
 

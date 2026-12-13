@@ -2,8 +2,8 @@ class Swe < Formula
   include Language::Python::Virtualenv
 
   desc "Manage AI coding CLIs, their sessions, usage and rate limits"
-  homepage "https://github.com/c-wenlong/swe"
-  url "https://github.com/c-wenlong/swe/releases/download/v1.2.4/swe-1.2.4-py3-none-any.whl",
+  homepage "https://github.com/starship-terminal/swe"
+  url "https://github.com/starship-terminal/swe/releases/download/v1.2.4/swe-1.2.4-py3-none-any.whl",
       using: :nounzip
   sha256 "677bd0607bf53cd376794f936fde53d25e586bdd3922372ea45c815826eb14c2"
   license "MIT"
