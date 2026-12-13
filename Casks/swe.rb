@@ -19,28 +19,28 @@ cask "swe" do
   app "SWE.app"
 
   uninstall launchctl: [
-              "com.cwenlong.swe.fan",
               "com.cwenlong.quiver.fan",
+              "com.cwenlong.swe.fan",
             ],
             delete:    [
-              "/Library/LaunchDaemons/com.cwenlong.swe.fan.plist",
               "/Library/LaunchDaemons/com.cwenlong.quiver.fan.plist",
-              "/Library/PrivilegedHelperTools/com.cwenlong.swe.fan",
+              "/Library/LaunchDaemons/com.cwenlong.swe.fan.plist",
               "/Library/PrivilegedHelperTools/com.cwenlong.quiver.fan",
+              "/Library/PrivilegedHelperTools/com.cwenlong.swe.fan",
             ]
 
   zap trash: [
-    "~/Library/Caches/com.cwenlong.swe",
     "~/Library/Caches/com.cwenlong.quiver",
-    "~/Library/Containers/com.cwenlong.swe.widgets",
+    "~/Library/Caches/com.cwenlong.swe",
     "~/Library/Containers/com.cwenlong.quiver.widgets",
-    "~/Library/HTTPStorages/com.cwenlong.swe",
+    "~/Library/Containers/com.cwenlong.swe.widgets",
     "~/Library/HTTPStorages/com.cwenlong.quiver",
-    "~/Library/Preferences/com.cwenlong.swe.plist",
+    "~/Library/HTTPStorages/com.cwenlong.swe",
     "~/Library/Preferences/com.cwenlong.quiver.plist",
-    "~/Library/Saved Application State/com.cwenlong.swe.savedState",
+    "~/Library/Preferences/com.cwenlong.swe.plist",
     "~/Library/Saved Application State/com.cwenlong.quiver.savedState",
-    "~/Library/WebKit/com.cwenlong.swe",
+    "~/Library/Saved Application State/com.cwenlong.swe.savedState",
     "~/Library/WebKit/com.cwenlong.quiver",
+    "~/Library/WebKit/com.cwenlong.swe",
   ]
 end
